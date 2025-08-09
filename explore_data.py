@@ -18,7 +18,7 @@ def explore_data():
     y = np.load(data_dir / "y.npy")
     classes = np.load(data_dir / "label_classes.npy")
     
-    print(f"✅ Loaded data:")
+    print(f"Loaded data:")
     print(f"   X shape: {X.shape}")
     print(f"   y shape: {y.shape}")
     print(f"   Classes: {classes}")
@@ -32,14 +32,14 @@ def explore_data():
         'data_dir': data_dir
     })
     
-    print("🎯 Data is now loaded! You can explore it:")
+    print("Data is now loaded! You can explore it:")
     print()
-    print("📊 Available variables:")
+    print("Available variables:")
     print("   X - Feature array (shape: {X.shape})")
     print("   y - Labels array (shape: {y.shape})")
     print("   classes - Class names (shape: {classes.shape})")
     print()
-    print("🔍 Example commands you can try:")
+    print("Example commands you can try:")
     print("   X[0]                    # First sample")
     print("   X[0, :10, :10]          # First 10x10 values of first sample")
     print("   classes[y[0]]            # Class name of first sample")
@@ -48,7 +48,7 @@ def explore_data():
     print("   X.min(), X.max()        # Value range")
     print("   np.unique(y, return_counts=True)  # Class distribution")
     print()
-    print("💡 Tips:")
+    print("Tips:")
     print("   - Each X[i] is a 128x128 mel spectrogram")
     print("   - Values are in decibels (typically -80 to 0)")
     print("   - y[i] gives the class index for sample i")
@@ -58,7 +58,7 @@ def explore_data():
     # Start interactive mode
     try:
         import code
-        code.interact(local=globals(), banner="🎵 Interactive IRMAS Data Explorer\nType 'exit()' to quit")
+        code.interact(local=globals(), banner="Interactive IRMAS Data Explorer\nType 'exit()' to quit")
     except ImportError:
         print("Interactive mode not available. Here's a sample:")
         print(f"First sample ({classes[y[0]]}):")
