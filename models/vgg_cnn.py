@@ -219,4 +219,4 @@ if __name__ == "__main__":
     for name, feature_map in feature_maps.items():
         print(f"{name}: {feature_map.shape}")
     
-    print(f"Output range: [{output.min():.3f}, {output.max():.3f}] (should be [0,1] for sigmoid)") 
+    print(f"Output range: [{output.min():.3f}, {output.max():.3f}] (should be [0,1] for softmax)") 

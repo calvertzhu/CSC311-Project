@@ -23,15 +23,6 @@ DATA_CONFIG = {
     "test_processed_dir": PROJECT_ROOT / "data" / "test_processed"
 }
 
-# Model configuration
-MODEL_CONFIG = {
-    "batch_size": 32,
-    "epochs": 100,
-    "learning_rate": 0.001,
-    "validation_split": 0.2,
-    "random_state": 42
-}
-
 # Instrument label mapping
 LABEL_MAP = {
     'cel': 'cello',
